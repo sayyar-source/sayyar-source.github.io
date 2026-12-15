@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FieldOps Live | Maintenance dispatch demo</title>
+  <meta name="description" content="Try a live, browser-local maintenance queue for reporting equipment faults and dispatching technicians.">
+  <link rel="stylesheet" href="./fieldops.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="bar">
+    <div class="shell bar-content">
+      <a class="brand" href="/projects/fieldops-live"><span>FieldOps</span> Live</a>
+      <a class="quiet" href="/projects/fieldops-live">Back to the case study</a>
+    </div>
+  </header>
+  <main class="shell">
+    <div class="intro">
+      <div>
+        <h1>Maintenance dispatch</h1>
+        <p>Report an equipment fault, assign a technician and follow the repair through to resolution.</p>
+      </div>
+      <a class="secondary" href="./index.html" target="_blank" rel="noopener">Open a second tab</a>
+    </div>
+    <p class="sync-note"><span aria-hidden="true" class="signal"></span> Sample data stays in this browser. Open another tab to see changes sync.</p>
+    <dl class="metrics">
+      <div><dt>Awaiting assignment</dt><dd id="reported-count">–</dd></div>
+      <div><dt>Assigned or in repair</dt><dd id="active-count">–</dd></div>
+      <div><dt>Resolved</dt><dd id="resolved-count">–</dd></div>
+    </dl>
+    <div class="workspace">
+      <section class="report" aria-labelledby="report-title">
+        <h2 id="report-title">Report a fault</h2>
+        <form id="report-form">
+          <fieldset disabled>
+            <label for="equipment">Equipment</label>
+            <select id="equipment" name="equipment" required><option value="" disabled selected>Select equipment</option></select>
+            <label for="priority">Priority</label>
+            <select id="priority" name="priority" required></select>
+            <label for="description">What happened?</label>
+            <textarea id="description" name="description" rows="4" maxlength="240" required placeholder="Example: The pump vibrates at startup"></textarea>
+            <button type="submit">Report fault</button>
+          </fieldset>
+        </form>
+        <p id="feedback" role="status" class="feedback"></p>
+      </section>
+      <section class="queue" aria-labelledby="queue-title">
+        <div class="queue-heading">
+          <h2 id="queue-title">Work queue</h2>
+          <div class="filter">
+            <label for="status-filter">Status</label>
+            <select id="status-filter"><option value="">All statuses</option></select>
+          </div>
+        </div>
+        <div id="queue" class="incident-list"><p class="empty">Loading work queue…</p></div>
+      </section>
+    </div>
+    <noscript><p class="empty">Enable JavaScript to try the maintenance demo.</p></noscript>
+  </main>
+</body>
+</html>

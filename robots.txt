@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://sayyar-source.github.io
+Sitemap: https://sayyar-source.github.io/sitemap.xml

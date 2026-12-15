@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Try shortest and step-free indoor routing through a fictional two-floor exhibition centre.">
+  <title>AccessRoute | Indoor routing demo</title>
+  <link rel="stylesheet" href="./accessroute.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-content">
+      <a class="brand" href="/projects/accessroute"><span>Access</span>Route</a>
+      <a class="back" href="/projects/accessroute">Back to the case study</a>
+    </div>
+  </header>
+  <main class="shell">
+    <div class="intro">
+      <p class="eyebrow">Indoor routing demo</p>
+      <h1>Exhibition Centre</h1>
+      <p>Find a route between two points in a fictional venue. Try closing a lift and see how the route changes.</p>
+    </div>
+    <div class="layout">
+      <section class="panel controls" aria-labelledby="settings-title">
+        <h2 id="settings-title">Plan a route</h2>
+        <form id="route-form">
+          <label for="start">Starting point</label>
+          <select id="start" name="start"></select>
+          <label for="end">Destination</label>
+          <select id="end" name="end"></select>
+          <fieldset class="travel-mode">
+            <legend>Route preference</legend>
+            <div class="segment">
+              <label><input type="radio" name="mode" value="step-free" checked><span>Step-free</span></label>
+              <label><input type="radio" name="mode" value="shortest"><span>Shortest</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="disruptions">
+            <legend>Simulate closures</legend>
+            <label><input type="checkbox" name="closure" value="westLift"> West lift out of service</label>
+            <label><input type="checkbox" name="closure" value="eastLift"> East lift out of service</label>
+            <label><input type="checkbox" name="closure" value="mainCorridor"> Ground-floor central corridor closed</label>
+          </fieldset>
+          <button type="reset" class="reset">Reset route</button>
+        </form>
+      </section>
+      <div class="results">
+        <section class="panel map-panel" aria-labelledby="floor-title">
+          <div class="map-header">
+            <h2 id="floor-title">Floor plan</h2>
+            <div class="floor-tabs" role="group" aria-label="Floor">
+              <button type="button" data-floor="0" aria-pressed="true">Ground</button>
+              <button type="button" data-floor="1" aria-pressed="false">First</button>
+            </div>
+          </div>
+          <div class="drawing">
+            <svg id="map" viewBox="0 0 760 360" role="img" aria-label="Exhibition centre floor plan"></svg>
+          </div>
+          <div class="legend"><span><i class="route-key" aria-hidden="true"></i> Planned route</span><span><i class="closed-key" aria-hidden="true"></i> Closed</span></div>
+        </section>
+        <section class="panel itinerary" aria-labelledby="itinerary-title">
+          <h2 id="itinerary-title">Route details</h2>
+          <p id="route-summary" role="status">Calculating the route…</p>
+          <ol id="directions"></ol>
+          <p class="fine-print">Distances are approximate. This demo uses a fictional venue.</p>
+        </section>
+      </div>
+    </div>
+    <noscript><p class="panel">Enable JavaScript to try the routing demo.</p></noscript>
+  </main>
+</body>
+</html>

@@ -1,0 +1,17 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Illustrated API demo using sample data.
+Create a purchase request, then find it by supplier.
+
+00:00:08.000 --> 00:00:20.000
+POST a purchase request for supplier 17
+with 24 bearing assemblies.
+
+00:00:20.000 --> 00:00:29.000
+201 Created. The API returns a request number
+and the new record has pending status.
+
+00:00:29.000 --> 00:00:42.000
+GET the purchase requests for supplier 17.
+The new request is shown in that supplier’s list.

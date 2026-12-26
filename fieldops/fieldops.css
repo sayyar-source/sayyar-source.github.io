@@ -23,7 +23,7 @@ button:disabled { opacity: .5; cursor: wait; }
 .bar-content { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 64px; }
 .brand { text-decoration: none; font-size: 1.25rem; color: #eef5ff; letter-spacing: -.035em; }
 .brand span { font-weight: 800; color: var(--accent); }
-.quiet { color: var(--muted); font-size: .9rem; }
+.quiet { color: var(--muted); font-size: .9rem; padding-block: .25rem; }
 main { padding-block: 3rem; }
 .intro { display: flex; align-items: end; justify-content: space-between; gap: 1rem; }
 h1, h2, h3, p, dl, dd { margin: 0; }

@@ -1,0 +1,17 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Örnek verilerle resimli API anlatımı.
+Bir satın alma talebi oluşturun, sonra tedarikçiye göre bulun.
+
+00:00:08.000 --> 00:00:20.000
+17 numaralı tedarikçi için 24 rulman grubu içeren
+bir satın alma talebi POST ile gönderilir.
+
+00:00:20.000 --> 00:00:29.000
+201 Created. API bir talep numarası döndürür,
+yeni kayıt beklemede durumundadır.
+
+00:00:29.000 --> 00:00:42.000
+17 numaralı tedarikçinin talepleri GET ile istenir.
+Yeni talep o tedarikçinin listesinde görünür.

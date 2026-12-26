@@ -8,6 +8,8 @@
   "keep_vars": true,
   // On in the dashboard today. Without this line a deployment could turn the logs off.
   "observability": { "enabled": true },
+  // Cloudflare builds a preview address for every pull request and needs this block for it.
+  "previews": {},
   "assets": {
     "directory": "./",
     "html_handling": "auto-trailing-slash",

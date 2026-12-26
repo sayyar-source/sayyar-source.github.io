@@ -1,5 +1,4 @@
 User-Agent: *
 Allow: /
 
-Host: https://mseyyar.com
 Sitemap: https://mseyyar.com/sitemap.xml

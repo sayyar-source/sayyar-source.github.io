@@ -1,0 +1,78 @@
+# Muhammed Seyyar
+
+> Muhammed Seyyar (also spelled Mohammad Sayyar) is a Senior .NET Full Stack Developer based in Izmir, Türkiye, with 10+ years of experience in enterprise applications for banking, ERP and e-invoicing. The current role is Senior Full Stack .NET Developer at Uzser Teknoloji in İzmir.
+
+## Professional summary
+
+- Name: Muhammed Seyyar, also spelled Mohammad Sayyar
+- Title: Senior .NET Full Stack Developer
+- Location: Izmir, Türkiye
+- Current role: Senior Full Stack .NET Developer, Uzser Teknoloji, İzmir (since 06/2025)
+- Education: MSc in Computer Science, Islamic Azad University, Tabriz (2014); BSc in Computer Science, Islamic Azad University, Bonab (2010)
+- Languages: Turkish (native), Azerbaijani (native), Persian (native), English (advanced)
+
+## Enterprise software engineering
+
+I am a software engineer with over 10 years of professional experience in enterprise applications. My main work is on the back end with C#, ASP.NET Core and SQL Server, and I also build user interfaces with Angular, React, Vue.js and Blazor.
+
+Most of my recent projects connect separate systems: ERP products, e-invoicing services, bank data and accounting software. Before that I worked on banking CRM, investment, parking and manufacturing software.
+
+My core stack is C#, .NET, Angular and SQL Server. I also work with microservices, RabbitMQ, Redis and the ERP platforms Logo Tiger, Netsis and Mikro.
+
+## Banking applications
+
+Senior Full Stack .NET Developer at İş Teknoloji, Ankara (10/2022 to 06/2025): Banking CRM with real-time notifications; DDD/CQRS microservices; REST and gRPC APIs, RabbitMQ; Redis caching and EF Core optimization; Angular, Vue.js and Blazor UI; Azure DevOps, Docker, ELK.
+
+- [Banking CRM Platform](https://mseyyar.com/projects/banking-crm-platform/): Enterprise banking CRM platform with modular services for customer management, accounts, loans, notifications and reporting. Company project at İş Teknoloji.
+
+## ERP and e-invoice integrations
+
+- [Turkey–Germany Invoice Integration Portal](https://mseyyar.com/projects/turkey-germany-invoice-portal/): A portal that integrates bills and invoices between Turkish ERP systems and German accounting and e-invoicing platforms. Company project at Uzser Teknoloji.
+- [ERP & E-Invoice Integrations](https://mseyyar.com/projects/erp-e-invoice-integrations/): Enterprise integrations connecting ERP and accounting systems with e-invoice and e-document services. Company project at Uzser Teknoloji.
+- [BulutTahsilat ↔ Logo / Netsis Transfer](https://mseyyar.com/projects/buluttahsilat-logo-netsis-transfer/): Data transfer integration between BulutTahsilat and the Logo and Netsis ERP systems. Company project at Uzser Teknoloji.
+- [QuickBooks Integration](https://mseyyar.com/projects/quickbooks-integration/): Integration between accounting platforms to synchronize business and financial data. Company project at Uzser Teknoloji.
+
+Systems:
+
+- Netsis (ERP, Türkiye): ERP product line from the Turkish vendor Logo. Integrated through NetOpenX and REST.
+- Logo (ERP, Türkiye): ERP products from the Turkish vendor Logo, including Logo Tiger. Logo Tiger integrated through REST.
+- Mikro (ERP, Türkiye): ERP and accounting software from the Turkish vendor Mikro. Connected to e-invoice services and to the Turkey–Germany portal.
+- GİB e-Fatura (E-invoicing, Türkiye): Electronic invoice system of the Turkish Revenue Administration (GİB). Connected to Netsis, Logo Tiger and Mikro.
+- BulutTahsilat (Bank data, Türkiye): Platform that brings account activity from several banks together on one screen. Data transfer with Logo and Netsis.
+- B2Brouter (E-invoicing): Platform for exchanging electronic invoices with customers and suppliers. E-invoicing side of the Turkey–Germany portal.
+- DATEV (Accounting, Germany): German provider of software for accounting and tax advisors. Accounting side of the Turkey–Germany portal.
+- QuickBooks (Accounting): Accounting software from Intuit. Synchronization of business and financial data.
+
+## Manufacturing
+
+- [Factory Production Planning](https://mseyyar.com/projects/factory-production-planning/): A production planning and management system for a cotton yarn manufacturing factory. Company project at Uzser Teknoloji.
+
+## Personal software projects
+
+- [Supplier Portal](https://mseyyar.com/projects/supplier-portal/): A Blazor portal for creating purchase requests, updating their items and filtering requests by supplier. Source code: https://github.com/sayyar-source/SupplierPortal
+- [Patient Tracking System](https://mseyyar.com/projects/patient-tracking-system/): A prototype for managing patient records and history, built with .NET 9 services, JWT authentication and an Angular interface. Source code: https://github.com/sayyar-source/AI-Supported-Patient-Tracking
+
+## Interactive demonstrations
+
+- [AccessRoute demo](https://mseyyar.com/accessroute/): runs in the browser. [Case study](https://mseyyar.com/projects/accessroute/): An indoor wayfinding demo that compares shortest and step-free routes across a two-floor venue and reroutes when lifts or corridors close.
+- [FieldOps Live demo](https://mseyyar.com/fieldops/): runs in the browser. [Case study](https://mseyyar.com/projects/fieldops-live/): An interactive maintenance dispatch demo for reporting equipment faults, assigning technicians, and tracking downtime.
+
+## Resume
+
+- [Resume in English](https://mseyyar.com/resume/)
+- [Resume in Turkish](https://mseyyar.com/tr/resume/)
+
+## Professional profiles
+
+- [LinkedIn](https://www.linkedin.com/in/sayyar84)
+- [GitHub](https://github.com/sayyar-source)
+
+## Contact
+
+- Email: eng.sayyar@gmail.com
+- [Contact section](https://mseyyar.com/#contact)
+
+## Turkish version
+
+- [Home](https://mseyyar.com/tr/)
+- [Projects](https://mseyyar.com/tr/projects/)

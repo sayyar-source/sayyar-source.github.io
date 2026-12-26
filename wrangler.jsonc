@@ -1,0 +1,18 @@
+// Template. Copy to the root of sayyar-source/sayyar-source.github.io, the repository that Cloudflare deploys.
+// It adds the site's own 404 page. Everything else stays as it is in the dashboard.
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "sayyar-source-github-io",
+  "compatibility_date": "2026-12-16",
+  // Keeps variables that were set in the dashboard.
+  "keep_vars": true,
+  // On in the dashboard today. Without this line a deployment could turn the logs off.
+  "observability": { "enabled": true },
+  // Cloudflare builds a preview address for every pull request and needs this block for it.
+  "previews": {},
+  "assets": {
+    "directory": "./",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

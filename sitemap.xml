@@ -1,63 +1,253 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 <url>
 <loc>https://mseyyar.com/</loc>
-<changefreq>monthly</changefreq>
-<priority>1</priority>
+<xhtml:link rel="alternate" hreflang="en" href="https://mseyyar.com/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://mseyyar.com/tr/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mseyyar.com/" />
+<lastmod>2026-12-26</lastmod>
+</url>
+<url>
+<loc>https://mseyyar.com/tr/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://mseyyar.com/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://mseyyar.com/tr/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mseyyar.com/" />
+<lastmod>2026-12-26</lastmod>
 </url>
 <url>
 <loc>https://mseyyar.com/projects/</loc>
-<changefreq>monthly</changefreq>
-<priority>0.8</priority>
+<xhtml:link rel="alternate" hreflang="en" href="https://mseyyar.com/projects/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://mseyyar.com/tr/projects/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mseyyar.com/projects/" />
+<lastmod>2026-12-26</lastmod>
+</url>
+<url>
+<loc>https://mseyyar.com/tr/projects/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://mseyyar.com/projects/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://mseyyar.com/tr/projects/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mseyyar.com/projects/" />
+<lastmod>2026-12-26</lastmod>
+</url>
+<url>
+<loc>https://mseyyar.com/resume/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://mseyyar.com/resume/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://mseyyar.com/tr/resume/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mseyyar.com/resume/" />
+<lastmod>2026-12-26</lastmod>
+</url>
+<url>
+<loc>https://mseyyar.com/tr/resume/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://mseyyar.com/resume/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://mseyyar.com/tr/resume/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mseyyar.com/resume/" />
+<lastmod>2026-12-26</lastmod>
 </url>
 <url>
 <loc>https://mseyyar.com/projects/turkey-germany-invoice-portal/</loc>
-<changefreq>yearly</changefreq>
-<priority>0.6</priority>
+<xhtml:link rel="alternate" hreflang="en" href="https://mseyyar.com/projects/turkey-germany-invoice-portal/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://mseyyar.com/tr/projects/turkey-germany-invoice-portal/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mseyyar.com/projects/turkey-germany-invoice-portal/" />
+<image:image>
+<image:loc>https://mseyyar.com/images/projects/turkey-germany-invoice-portal.webp</image:loc>
+</image:image>
+<lastmod>2026-12-26</lastmod>
+</url>
+<url>
+<loc>https://mseyyar.com/tr/projects/turkey-germany-invoice-portal/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://mseyyar.com/projects/turkey-germany-invoice-portal/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://mseyyar.com/tr/projects/turkey-germany-invoice-portal/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mseyyar.com/projects/turkey-germany-invoice-portal/" />
+<image:image>
+<image:loc>https://mseyyar.com/images/projects/turkey-germany-invoice-portal.webp</image:loc>
+</image:image>
+<lastmod>2026-12-26</lastmod>
 </url>
 <url>
 <loc>https://mseyyar.com/projects/erp-e-invoice-integrations/</loc>
-<changefreq>yearly</changefreq>
-<priority>0.6</priority>
+<xhtml:link rel="alternate" hreflang="en" href="https://mseyyar.com/projects/erp-e-invoice-integrations/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://mseyyar.com/tr/projects/erp-e-invoice-integrations/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mseyyar.com/projects/erp-e-invoice-integrations/" />
+<image:image>
+<image:loc>https://mseyyar.com/images/projects/erp-e-invoice-integrations.webp</image:loc>
+</image:image>
+<lastmod>2026-12-26</lastmod>
+</url>
+<url>
+<loc>https://mseyyar.com/tr/projects/erp-e-invoice-integrations/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://mseyyar.com/projects/erp-e-invoice-integrations/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://mseyyar.com/tr/projects/erp-e-invoice-integrations/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mseyyar.com/projects/erp-e-invoice-integrations/" />
+<image:image>
+<image:loc>https://mseyyar.com/images/projects/erp-e-invoice-integrations.webp</image:loc>
+</image:image>
+<lastmod>2026-12-26</lastmod>
 </url>
 <url>
 <loc>https://mseyyar.com/projects/buluttahsilat-logo-netsis-transfer/</loc>
-<changefreq>yearly</changefreq>
-<priority>0.6</priority>
+<xhtml:link rel="alternate" hreflang="en" href="https://mseyyar.com/projects/buluttahsilat-logo-netsis-transfer/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://mseyyar.com/tr/projects/buluttahsilat-logo-netsis-transfer/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mseyyar.com/projects/buluttahsilat-logo-netsis-transfer/" />
+<image:image>
+<image:loc>https://mseyyar.com/images/projects/buluttahsilat-logo-netsis-transfer.webp</image:loc>
+</image:image>
+<lastmod>2026-12-26</lastmod>
+</url>
+<url>
+<loc>https://mseyyar.com/tr/projects/buluttahsilat-logo-netsis-transfer/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://mseyyar.com/projects/buluttahsilat-logo-netsis-transfer/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://mseyyar.com/tr/projects/buluttahsilat-logo-netsis-transfer/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mseyyar.com/projects/buluttahsilat-logo-netsis-transfer/" />
+<image:image>
+<image:loc>https://mseyyar.com/images/projects/buluttahsilat-logo-netsis-transfer.webp</image:loc>
+</image:image>
+<lastmod>2026-12-26</lastmod>
 </url>
 <url>
 <loc>https://mseyyar.com/projects/banking-crm-platform/</loc>
-<changefreq>yearly</changefreq>
-<priority>0.6</priority>
+<xhtml:link rel="alternate" hreflang="en" href="https://mseyyar.com/projects/banking-crm-platform/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://mseyyar.com/tr/projects/banking-crm-platform/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mseyyar.com/projects/banking-crm-platform/" />
+<image:image>
+<image:loc>https://mseyyar.com/images/projects/banking-crm-platform.webp</image:loc>
+</image:image>
+<lastmod>2026-12-26</lastmod>
+</url>
+<url>
+<loc>https://mseyyar.com/tr/projects/banking-crm-platform/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://mseyyar.com/projects/banking-crm-platform/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://mseyyar.com/tr/projects/banking-crm-platform/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mseyyar.com/projects/banking-crm-platform/" />
+<image:image>
+<image:loc>https://mseyyar.com/images/projects/banking-crm-platform.webp</image:loc>
+</image:image>
+<lastmod>2026-12-26</lastmod>
 </url>
 <url>
 <loc>https://mseyyar.com/projects/factory-production-planning/</loc>
-<changefreq>yearly</changefreq>
-<priority>0.6</priority>
+<xhtml:link rel="alternate" hreflang="en" href="https://mseyyar.com/projects/factory-production-planning/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://mseyyar.com/tr/projects/factory-production-planning/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mseyyar.com/projects/factory-production-planning/" />
+<image:image>
+<image:loc>https://mseyyar.com/images/projects/factory-production-planning.webp</image:loc>
+</image:image>
+<lastmod>2026-12-26</lastmod>
+</url>
+<url>
+<loc>https://mseyyar.com/tr/projects/factory-production-planning/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://mseyyar.com/projects/factory-production-planning/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://mseyyar.com/tr/projects/factory-production-planning/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mseyyar.com/projects/factory-production-planning/" />
+<image:image>
+<image:loc>https://mseyyar.com/images/projects/factory-production-planning.webp</image:loc>
+</image:image>
+<lastmod>2026-12-26</lastmod>
 </url>
 <url>
 <loc>https://mseyyar.com/projects/quickbooks-integration/</loc>
-<changefreq>yearly</changefreq>
-<priority>0.6</priority>
+<xhtml:link rel="alternate" hreflang="en" href="https://mseyyar.com/projects/quickbooks-integration/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://mseyyar.com/tr/projects/quickbooks-integration/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mseyyar.com/projects/quickbooks-integration/" />
+<image:image>
+<image:loc>https://mseyyar.com/images/projects/quickbooks-integration.webp</image:loc>
+</image:image>
+<lastmod>2026-12-26</lastmod>
+</url>
+<url>
+<loc>https://mseyyar.com/tr/projects/quickbooks-integration/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://mseyyar.com/projects/quickbooks-integration/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://mseyyar.com/tr/projects/quickbooks-integration/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mseyyar.com/projects/quickbooks-integration/" />
+<image:image>
+<image:loc>https://mseyyar.com/images/projects/quickbooks-integration.webp</image:loc>
+</image:image>
+<lastmod>2026-12-26</lastmod>
 </url>
 <url>
 <loc>https://mseyyar.com/projects/supplier-portal/</loc>
-<changefreq>yearly</changefreq>
-<priority>0.6</priority>
+<xhtml:link rel="alternate" hreflang="en" href="https://mseyyar.com/projects/supplier-portal/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://mseyyar.com/tr/projects/supplier-portal/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mseyyar.com/projects/supplier-portal/" />
+<image:image>
+<image:loc>https://mseyyar.com/images/projects/supplier-portal.webp</image:loc>
+</image:image>
+<lastmod>2026-12-26</lastmod>
+</url>
+<url>
+<loc>https://mseyyar.com/tr/projects/supplier-portal/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://mseyyar.com/projects/supplier-portal/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://mseyyar.com/tr/projects/supplier-portal/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mseyyar.com/projects/supplier-portal/" />
+<image:image>
+<image:loc>https://mseyyar.com/images/projects/supplier-portal.webp</image:loc>
+</image:image>
+<lastmod>2026-12-26</lastmod>
 </url>
 <url>
 <loc>https://mseyyar.com/projects/patient-tracking-system/</loc>
-<changefreq>yearly</changefreq>
-<priority>0.6</priority>
+<xhtml:link rel="alternate" hreflang="en" href="https://mseyyar.com/projects/patient-tracking-system/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://mseyyar.com/tr/projects/patient-tracking-system/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mseyyar.com/projects/patient-tracking-system/" />
+<image:image>
+<image:loc>https://mseyyar.com/images/projects/patient-tracking-system.webp</image:loc>
+</image:image>
+<lastmod>2026-12-26</lastmod>
+</url>
+<url>
+<loc>https://mseyyar.com/tr/projects/patient-tracking-system/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://mseyyar.com/projects/patient-tracking-system/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://mseyyar.com/tr/projects/patient-tracking-system/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mseyyar.com/projects/patient-tracking-system/" />
+<image:image>
+<image:loc>https://mseyyar.com/images/projects/patient-tracking-system.webp</image:loc>
+</image:image>
+<lastmod>2026-12-26</lastmod>
 </url>
 <url>
 <loc>https://mseyyar.com/projects/accessroute/</loc>
-<changefreq>yearly</changefreq>
-<priority>0.6</priority>
+<xhtml:link rel="alternate" hreflang="en" href="https://mseyyar.com/projects/accessroute/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://mseyyar.com/tr/projects/accessroute/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mseyyar.com/projects/accessroute/" />
+<image:image>
+<image:loc>https://mseyyar.com/images/projects/accessroute.webp</image:loc>
+</image:image>
+<lastmod>2026-12-26</lastmod>
+</url>
+<url>
+<loc>https://mseyyar.com/tr/projects/accessroute/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://mseyyar.com/projects/accessroute/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://mseyyar.com/tr/projects/accessroute/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mseyyar.com/projects/accessroute/" />
+<image:image>
+<image:loc>https://mseyyar.com/images/projects/accessroute.webp</image:loc>
+</image:image>
+<lastmod>2026-12-26</lastmod>
 </url>
 <url>
 <loc>https://mseyyar.com/projects/fieldops-live/</loc>
-<changefreq>yearly</changefreq>
-<priority>0.6</priority>
+<xhtml:link rel="alternate" hreflang="en" href="https://mseyyar.com/projects/fieldops-live/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://mseyyar.com/tr/projects/fieldops-live/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mseyyar.com/projects/fieldops-live/" />
+<image:image>
+<image:loc>https://mseyyar.com/images/projects/fieldops-live.webp</image:loc>
+</image:image>
+<lastmod>2026-12-26</lastmod>
+</url>
+<url>
+<loc>https://mseyyar.com/tr/projects/fieldops-live/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://mseyyar.com/projects/fieldops-live/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://mseyyar.com/tr/projects/fieldops-live/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mseyyar.com/projects/fieldops-live/" />
+<image:image>
+<image:loc>https://mseyyar.com/images/projects/fieldops-live.webp</image:loc>
+</image:image>
+<lastmod>2026-12-26</lastmod>
+</url>
+<url>
+<loc>https://mseyyar.com/accessroute/</loc>
+<lastmod>2026-12-15</lastmod>
+</url>
+<url>
+<loc>https://mseyyar.com/fieldops/</loc>
+<lastmod>2026-12-15</lastmod>
 </url>
 </urlset>

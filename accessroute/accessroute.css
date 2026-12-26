@@ -23,7 +23,7 @@ button { cursor: pointer; }
 .topbar-content { display: flex; justify-content: space-between; align-items: center; min-height: 62px; gap: 1rem; }
 .brand { color: #eff5fd; text-decoration: none; font-weight: 800; letter-spacing: -.03em; font-size: 1.3rem; }
 .brand span { color: var(--cyan); }
-.back { color: var(--muted); font-size: .9rem; }
+.back { color: var(--muted); font-size: .9rem; padding-block: .25rem; }
 main { padding-block: 2.8rem 3.5rem; }
 h1, h2, p { margin: 0; }
 .eyebrow { color: var(--cyan); font-size: .82rem; font-weight: 750; letter-spacing: .1em; text-transform: uppercase; }

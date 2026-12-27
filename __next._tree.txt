@@ -4,4 +4,4 @@
 :HL["/images/portrait-2026-12.webp","image",{"type":"image/avif","fetchPriority":"high","imageSrcSet":"/images/portrait-2026-12-320.avif 320w, /images/portrait-2026-12-640.avif 640w, /images/portrait-2026-12-800.avif 800w, /images/portrait-2026-12-1100.avif 1100w","imageSizes":"(min-width: 1024px) 515px, (min-width: 640px) 390px, 306px"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"(en)","h":112,"c":"$Q2"}]]
-0:{"b":"pEcJvSHQJG6bftwVkI66l","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"c-G1aBEFYw_VRwg000OkB","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

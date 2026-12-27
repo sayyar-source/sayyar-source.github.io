@@ -19,14 +19,14 @@
 <xhtml:link rel="alternate" hreflang="en" href="https://mseyyar.com/projects/" />
 <xhtml:link rel="alternate" hreflang="tr" href="https://mseyyar.com/tr/projects/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://mseyyar.com/projects/" />
-<lastmod>2026-12-26</lastmod>
+<lastmod>2026-12-27</lastmod>
 </url>
 <url>
 <loc>https://mseyyar.com/tr/projects/</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://mseyyar.com/projects/" />
 <xhtml:link rel="alternate" hreflang="tr" href="https://mseyyar.com/tr/projects/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://mseyyar.com/projects/" />
-<lastmod>2026-12-26</lastmod>
+<lastmod>2026-12-27</lastmod>
 </url>
 <url>
 <loc>https://mseyyar.com/resume/</loc>
@@ -41,6 +41,26 @@
 <xhtml:link rel="alternate" hreflang="tr" href="https://mseyyar.com/tr/resume/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://mseyyar.com/resume/" />
 <lastmod>2026-12-26</lastmod>
+</url>
+<url>
+<loc>https://mseyyar.com/projects/purchasing-workflow-elsa/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://mseyyar.com/projects/purchasing-workflow-elsa/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://mseyyar.com/tr/projects/purchasing-workflow-elsa/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mseyyar.com/projects/purchasing-workflow-elsa/" />
+<image:image>
+<image:loc>https://mseyyar.com/images/projects/purchasing-workflow-elsa.webp</image:loc>
+</image:image>
+<lastmod>2026-12-27</lastmod>
+</url>
+<url>
+<loc>https://mseyyar.com/tr/projects/purchasing-workflow-elsa/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://mseyyar.com/projects/purchasing-workflow-elsa/" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://mseyyar.com/tr/projects/purchasing-workflow-elsa/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://mseyyar.com/projects/purchasing-workflow-elsa/" />
+<image:image>
+<image:loc>https://mseyyar.com/images/projects/purchasing-workflow-elsa.webp</image:loc>
+</image:image>
+<lastmod>2026-12-27</lastmod>
 </url>
 <url>
 <loc>https://mseyyar.com/projects/turkey-germany-invoice-portal/</loc>

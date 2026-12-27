@@ -49,11 +49,13 @@ Systems:
 
 ## Personal software projects
 
+- [Purchasing Workflows with Elsa](https://mseyyar.com/projects/purchasing-workflow-elsa/): Turn an approved purchase request into a quotation or start one directly. The total determines who approves it. Source code: https://github.com/sayyar-source/Purchasing-Workflow-Elsa/tree/railway-demo
 - [Supplier Portal](https://mseyyar.com/projects/supplier-portal/): A Blazor portal for creating purchase requests, updating their items and filtering requests by supplier. Source code: https://github.com/sayyar-source/SupplierPortal
 - [Patient Tracking System](https://mseyyar.com/projects/patient-tracking-system/): A prototype for managing patient records and history, built with .NET 9 services, JWT authentication and an Angular interface. Source code: https://github.com/sayyar-source/AI-Supported-Patient-Tracking
 
 ## Interactive demonstrations
 
+- [Purchasing Workflows with Elsa demo](https://satinalma.mseyyar.com/): runs in the browser. [Case study](https://mseyyar.com/projects/purchasing-workflow-elsa/): Turn an approved purchase request into a quotation or start one directly. The total determines who approves it.
 - [AccessRoute demo](https://mseyyar.com/accessroute/): runs in the browser. [Case study](https://mseyyar.com/projects/accessroute/): An indoor wayfinding demo that compares shortest and step-free routes across a two-floor venue and reroutes when lifts or corridors close.
 - [FieldOps Live demo](https://mseyyar.com/fieldops/): runs in the browser. [Case study](https://mseyyar.com/projects/fieldops-live/): An interactive maintenance dispatch demo for reporting equipment faults, assigning technicians, and tracking downtime.
 
